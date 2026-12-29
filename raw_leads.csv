@@ -1,0 +1,13 @@
+submission_id,full_name,company,email,source,submitted_at,consent_to_contact
+R001,Alex Chen,North Demo, alex.chen@example.invalid ,Google Ads,2026-11-01T09:00:00Z,true
+R002,Taylor Wu,West Demo,taylor.wu@example.invalid,Meta,2026-11-02T10:00:00Z,true
+R003,Alex Chen,North Demo,ALEX.CHEN@example.invalid,LinkedIn,2026-11-04T11:00:00Z,true
+R004,Jordan Lin,East Demo,,Google Ads,2026-11-05T10:00:00Z,true
+R005,Casey Zhang,South Demo,casey.zhang@example.invalid,Referral,2026-11-06T10:00:00Z,false
+R006,Sam Li,Central Demo,sam.li@example.invalid,,2026-11-07T10:00:00Z,true
+R007,Robin Wang,North Demo,robin.wang@example.invalid,Organic,2026-11-08T10:00:00Z,true
+R008,Taylor Wu,West Demo,taylor.wu@example.invalid ,Google Ads,2026-11-09T10:00:00Z,false
+R009,Morgan Liu,East Demo,morgan.liu.example.invalid,Meta,2026-11-10T10:00:00Z,true
+R010,Jamie Zhou,Central Demo,jamie.zhou@example.invalid,LinkedIn,2026-11-11T10:00:00Z,true
+R011,Sam Li,Central Demo,SAM.LI@example.invalid,Referral,2026-11-12T10:00:00Z,true
+R012,Drew Sun,South Demo,drew.sun@example.invalid,Organic,2026-11-13T10:00:00Z,true
